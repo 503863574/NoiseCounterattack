@@ -1,0 +1,12 @@
+{
+  "threshold_db": -57.178423236514526,
+  "delay_ms": 250,
+  "output_gain": 0.9,
+  "alarm_gain": 0.55,
+  "mode": "monitor",
+  "trigger_mode": "peak",
+  "input_gain_db": 4.066390041493776,
+  "input_device": null,
+  "output_device": null,
+  "output_dir": "D:/data"
+}
